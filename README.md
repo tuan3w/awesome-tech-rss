@@ -58,6 +58,10 @@ http://news.ycombinator.com/rss
 ```
 http://guykawasaki.com/feed/
 ```
+- [Tivrin Tech & AI Engineering Roles](https://tivrin.com/jobs)
+```
+https://tivrin.com/feeds/rss/tech
+```
 - [Essays - Benedict Evans](https://www.ben-evans.com/benedictevans/)
 ```
 http://ben-evans.com/benedictevans?format=rss

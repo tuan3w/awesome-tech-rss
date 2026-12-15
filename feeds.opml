@@ -14,6 +14,7 @@
 			<outline text="Big Think" title="Big Think" type="rss" xmlUrl="https://feeds.feedburner.com/bigthink/main" />
 		</outline>
 		<outline text="Startup" title="Startup">
+			<outline text="VC Maps Updates" title="VC Maps Updates" type="rss" xmlUrl="https://vcmaps.com/feed.xml" />
 			<outline text="Steve Blank" title="Steve Blank" type="rss" xmlUrl="http://steveblank.com/feed/" />
 			<outline text="The singularity is nearer" title="The singularity is nearer" type="rss" xmlUrl="https://geohot.github.io/blog/feed.xml" />
 			<outline text="Hacker News" title="Hacker News" type="rss" xmlUrl="http://news.ycombinator.com/rss" />

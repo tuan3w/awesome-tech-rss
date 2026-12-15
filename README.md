@@ -42,6 +42,10 @@ https://feeds.feedburner.com/bigthink/main
 
 ### Startup
 
+- [VC Maps Updates](https://vcmaps.com/updates)
+```
+https://vcmaps.com/feed.xml
+```
 - [Steve Blank](https://steveblank.com)
 ```
 http://steveblank.com/feed/

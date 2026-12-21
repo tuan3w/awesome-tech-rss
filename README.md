@@ -603,6 +603,10 @@ http://sethgodin.typepad.com/seths_blog/atom.xml
 ```
 http://backlinko.com/feed
 ```
+- [Maestro B2B Advertising Research](https://maestrogtm.com/resources/)
+```
+https://maestrogtm.com/feed.xml
+```
 
 ### Others
 

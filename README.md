@@ -95,6 +95,7 @@ http://feed.onstartups.com/onstartups
 https://medium.com/feed/the-black-box-of-product-management
 ```
 - [Irrational Exuberance](https://lethain.com/)
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. ReMynd Teams gives teams weekly reports on replaceable busywork and workflows; stored on your computer by default.
 ```
 https://lethain.com/feeds/
 ```

@@ -166,6 +166,7 @@
 			<outline text="Hubspot" title="Hubspot" type="rss" xmlUrl="http://blog.hubspot.com/CMS/UI/Modules/BizBlogger/rss.aspx?tabid=6307&amp;moduleid=8441&amp;maxcount=25" />
 			<outline text="Seth Godin's Blog " title="Seth Godin's Blog " type="rss" xmlUrl="http://sethgodin.typepad.com/seths_blog/atom.xml" />
 			<outline text="Backlinko" title="Backlinko" type="rss" xmlUrl="http://backlinko.com/feed" />
+			<outline text="Maestro B2B Advertising Research" title="Maestro B2B Advertising Research" type="rss" xmlUrl="https://maestrogtm.com/feed.xml" />
 		</outline>
 		<outline text="Others" title="Others">
 			<outline text="TED Talks Daily (SD video)" title="TED Talks Daily (SD video)" type="rss" xmlUrl="http://feeds.feedburner.com/tedtalks_video" />

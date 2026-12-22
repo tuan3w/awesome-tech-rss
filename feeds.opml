@@ -89,6 +89,7 @@
 			<outline text="Joel on Software" title="Joel on Software" type="rss" xmlUrl="https://www.joelonsoftware.com/feed/" />
 			<outline text="The Pragmatic Engineer" title="The Pragmatic Engineer" type="rss" xmlUrl="https://blog.pragmaticengineer.com/rss/" />
 			<outline text="Nvidia Developer Blog" title="Nvidia Developer Blog" type="rss" xmlUrl="https://developer.nvidia.com/blog/feed" />
+			<outline text="Patterns - Anriku" title="Patterns - Anriku" type="rss" xmlUrl="https://anriku.com/en/patterns/feed.xml" />
 		</outline>
 		<outline text="Machine Learning" title="Machine Learning">
 			<outline text="Machine Learning Blog | ML@CMU | Carnegie Mellon University" title="Machine Learning Blog | ML@CMU | Carnegie Mellon University" type="rss" xmlUrl="https://blog.ml.cmu.edu/feed/" />

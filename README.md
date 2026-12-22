@@ -323,6 +323,10 @@ https://www.joelonsoftware.com/feed/
 ```
 https://developer.nvidia.com/blog/feed
 ```
+- [Patterns - Anriku](https://anriku.com/en/patterns/feed.xml)
+```
+https://anriku.com/en/patterns/feed.xml
+```
 
 ### Machine Learning
 

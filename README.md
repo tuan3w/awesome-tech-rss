@@ -138,7 +138,7 @@ https://techcrunch.com/feed/
 https://www.forbes.com/leadership/feed/
 ```
 - [Fast Company](https://www.fastcompany.com)
-- [Lynx Tech Blog](https://blog.lynxflow.co/en/) ([RSS](https://blog.lynxflow.co/en/index.xml)) - Bilingual AI engineering blog with 140 original deep-research benchmarks and open-source guides.
+- [Lynx Tech Blog](https://blog.lynxflow.co/en/) ([RSS](https://blog.lynxflow.co/en/categories/deep-research/index.xml)) - Bilingual AI engineering blog with 140 original deep-research benchmarks and open-source guides.
 ```
 http://feeds.feedburner.com/fastcompany/headlines
 ```

@@ -614,6 +614,10 @@ http://feeds.feedburner.com/tedtalks_video
 ```
 http://feeds.harvardbusiness.org/harvardbusiness/
 ```
+- [FinHot (English)](https://finhot.wangdada8208.xyz/en)
+```
+https://finhot.wangdada8208.xyz/en/feed.xml
+```
 
 ## Contribution
 

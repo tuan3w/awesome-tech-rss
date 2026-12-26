@@ -170,6 +170,7 @@
 		<outline text="Others" title="Others">
 			<outline text="TED Talks Daily (SD video)" title="TED Talks Daily (SD video)" type="rss" xmlUrl="http://feeds.feedburner.com/tedtalks_video" />
 			<outline text="HBR.org" title="HBR.org" type="rss" xmlUrl="http://feeds.harvardbusiness.org/harvardbusiness/" />
+			<outline text="FinHot (English)" title="FinHot (English)" type="rss" xmlUrl="https://finhot.wangdada8208.xyz/en/feed.xml" />
 		</outline>
 	</body>
 </opml>

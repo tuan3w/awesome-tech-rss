@@ -171,5 +171,6 @@
 			<outline text="TED Talks Daily (SD video)" title="TED Talks Daily (SD video)" type="rss" xmlUrl="http://feeds.feedburner.com/tedtalks_video" />
 			<outline text="HBR.org" title="HBR.org" type="rss" xmlUrl="http://feeds.harvardbusiness.org/harvardbusiness/" />
 		</outline>
-	</body>
+	    <outline text="Navacipta Teknologi" title="Navacipta Teknologi — Wawasan" type="rss" xmlUrl="https://navacipta.com/rss.xml" htmlUrl="https://navacipta.com/id/wawasan" />
+  </body>
 </opml>

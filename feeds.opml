@@ -152,6 +152,7 @@
 			<outline text="ScienceAlert" title="ScienceAlert" type="rss" xmlUrl="https://www.sciencealert.com/rss" />
 			<outline text="Singularity Hub" title="Singularity Hub" type="rss" xmlUrl="https://singularityhub.com/feed/" />
 			<outline text="Lesics" title="Lesics" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCqZQJ4600a9wIfMPbYc60OQ" />
+			<outline text="Health Vietnam" title="Health Vietnam" type="rss" xmlUrl="https://healthvietnam.com/feed.xml" />
 		</outline>
 		<outline text="Marketing" title="Marketing">
 			<outline text="Moz" title="Moz" type="rss" xmlUrl="http://feeds.feedburner.com/seomoz" />

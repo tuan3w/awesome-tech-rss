@@ -552,6 +552,10 @@ https://singularityhub.com/feed/
 ```
 https://www.youtube.com/feeds/videos.xml?channel_id=UCqZQJ4600a9wIfMPbYc60OQ
 ```
+- [Health Vietnam](https://healthvietnam.com)
+```
+https://healthvietnam.com/feed.xml
+```
 
 ### Marketing
 
